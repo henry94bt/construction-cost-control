@@ -1,0 +1,41 @@
+obra,isla,tipo,estado,presupuesto,avance,gasto
+Obra 01,Tenerife,Industrial,En curso,5263000,0.77,4023006.73
+Obra 02,Gran Canaria,Industrial,En curso,7362000,0.79,6103234.29
+Obra 03,Lanzarote,Reforma,Finalizada,773000,1.0,787103.3
+Obra 04,La Palma,Urbanización,En curso,1970000,0.65,1164609.5
+Obra 05,La Palma,Industrial,En curso,1870000,0.19,499536.0
+Obra 06,La Palma,Urbanización,En curso,2598000,0.56,1442273.18
+Obra 07,Fuerteventura,Vivienda,En curso,4732000,0.31,1493396.0
+Obra 08,Gran Canaria,Industrial,Finalizada,5545000,1.0,5677120.2
+Obra 09,Fuerteventura,Industrial,En curso,6884000,0.74,7215661.28
+Obra 10,La Palma,Urbanización,Finalizada,2187000,1.0,2073369.31
+Obra 11,Lanzarote,Energía,Finalizada,9427000,1.0,10001807.71
+Obra 12,La Palma,Reforma,En curso,1278000,0.63,798861.15
+Obra 13,La Palma,Industrial,Finalizada,1801000,1.0,1815819.06
+Obra 14,La Palma,Vivienda,Finalizada,6655000,1.0,7046408.54
+Obra 15,Fuerteventura,Urbanización,En curso,2736000,0.26,755012.06
+Obra 16,Lanzarote,Industrial,Finalizada,7712000,1.0,7668184.3
+Obra 17,Lanzarote,Reforma,Finalizada,1239000,1.0,1249113.89
+Obra 18,Tenerife,Urbanización,Finalizada,1027000,1.0,1087783.31
+Obra 19,Lanzarote,Industrial,Finalizada,7096000,1.0,7685873.32
+Obra 20,Gran Canaria,Energía,Finalizada,4771000,1.0,5959727.29
+Obra 21,Fuerteventura,Urbanización,En curso,2931000,0.49,1658347.62
+Obra 22,Lanzarote,Reforma,En curso,399000,0.43,172881.51
+Obra 23,Lanzarote,Energía,Finalizada,16729000,1.0,16984102.54
+Obra 24,La Palma,Energía,Finalizada,14404000,1.0,15532178.93
+Obra 25,Tenerife,Industrial,En curso,804000,0.78,564492.8
+Obra 26,Gran Canaria,Reforma,Finalizada,628000,1.0,574767.08
+Obra 27,Tenerife,Reforma,En curso,1912000,0.42,745052.4
+Obra 28,La Palma,Urbanización,En curso,1325000,0.57,726165.97
+Obra 29,Fuerteventura,Urbanización,Finalizada,2119000,1.0,2060520.3
+Obra 30,Gran Canaria,Industrial,Finalizada,1405000,1.0,1514527.19
+Obra 31,Tenerife,Energía,En curso,7514000,0.69,5290829.11
+Obra 32,Tenerife,Reforma,Finalizada,1352000,1.0,1737540.75
+Obra 33,Gran Canaria,Reforma,En curso,1856000,0.24,491960.12
+Obra 34,Fuerteventura,Urbanización,Finalizada,1858000,1.0,1977089.63
+Obra 35,Gran Canaria,Reforma,En curso,1368000,0.3,560034.6
+Obra 36,La Palma,Energía,En curso,13797000,0.24,3435455.72
+Obra 37,Lanzarote,Energía,En curso,16288000,0.88,17373785.27
+Obra 38,Tenerife,Vivienda,Finalizada,5275000,1.0,5501592.98
+Obra 39,Lanzarote,Vivienda,Finalizada,5753000,1.0,5819490.27
+Obra 40,Tenerife,Urbanización,En curso,1552000,0.58,893555.47
